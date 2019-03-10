@@ -13,7 +13,7 @@
     <p>I chose graphic design because I have a creative mind and energy. When I engage in some kind of creativity, I enter a different world and come out of it with a stunning result. Everybody appreciates it and I feel great about it. It is like a meditation!</p>
     </blockquote>
     </div> 
-        <div class="footer">Digidale Copyright © 2018
+        <div class="footer">Webdale Copyright © 2019
         </div>
    </body>
 </html>
